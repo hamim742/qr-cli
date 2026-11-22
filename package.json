@@ -1,0 +1,36 @@
+{
+  "name": "qrgen-cli",
+  "version": "1.0.0",
+  "description": "Generate QR codes from your terminal: print in the console or save as PNG/SVG. Supports URLs, text and WiFi.",
+  "type": "module",
+  "bin": {
+    "qrgen": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "qr",
+    "qrcode",
+    "qr-code",
+    "cli",
+    "npx",
+    "wifi",
+    "generator",
+    "terminal"
+  ],
+  "author": "Hamim",
+  "license": "MIT",
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
